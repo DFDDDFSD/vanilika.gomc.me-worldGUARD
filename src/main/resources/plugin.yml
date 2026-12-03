@@ -1,0 +1,333 @@
+name: VanilikaWorld
+version: '${project.version}'
+main: ru.vanilika.world.VanilikaWorld
+api-version: '1.21'
+softdepend: [LuckPerms]
+commands:
+  ve:
+    description: Vanilika World — редактор мира (/ve help)
+    usage: /ve <команда>
+    aliases: [vedit]
+  outzone:
+    description: Выйти за границу зоны спавна
+    usage: /outzone
+    aliases: [exitzone, leavespawn]
+  rg:
+    description: Vanilika World — регионы и флаги
+    usage: /rg <define|claim|remove|list|info|flag|addowner|addmember|...>
+    aliases: [region, vg]
+  "/wand":
+    description: Vanilika World //wand
+    usage: //wand
+  "/pos1":
+    description: Vanilika World //pos1
+    usage: //pos1
+  "/pos2":
+    description: Vanilika World //pos2
+    usage: //pos2
+  "/sel":
+    description: Vanilika World //sel
+    usage: //sel
+  "/size":
+    description: Vanilika World //size
+    usage: //size
+  "/expand":
+    description: Vanilika World //expand
+    usage: //expand
+  "/contract":
+    description: Vanilika World //contract
+    usage: //contract
+  "/shift":
+    description: Vanilika World //shift
+    usage: //shift
+  "/set":
+    description: Vanilika World //set
+    usage: //set
+  "/replace":
+    description: Vanilika World //replace
+    usage: //replace
+  "/walls":
+    description: Vanilika World //walls
+    usage: //walls
+  "/faces":
+    description: Vanilika World //faces
+    usage: //faces
+  "/sphere":
+    description: Vanilika World //sphere
+    usage: //sphere
+  "/hsphere":
+    description: Vanilika World //hsphere
+    usage: //hsphere
+  "/cyl":
+    description: Vanilika World //cyl
+    usage: //cyl
+  "/hcyl":
+    description: Vanilika World //hcyl
+    usage: //hcyl
+  "/stack":
+    description: Vanilika World //stack
+    usage: //stack
+  "/move":
+    description: Vanilika World //move
+    usage: //move
+  "/copy":
+    description: Vanilika World //copy
+    usage: //copy
+  "/cut":
+    description: Vanilika World //cut
+    usage: //cut
+  "/paste":
+    description: Vanilika World //paste
+    usage: //paste
+  "/rotate":
+    description: Vanilika World //rotate
+    usage: //rotate
+  "/flip":
+    description: Vanilika World //flip
+    usage: //flip
+  "/undo":
+    description: Vanilika World //undo
+    usage: //undo
+  "/redo":
+    description: Vanilika World //redo
+    usage: //redo
+  "/clearclipboard":
+    description: Vanilika World //clearclipboard
+    usage: //clearclipboard
+  "/count":
+    description: Vanilika World //count
+    usage: //count
+  "/drain":
+    description: Vanilika World //drain
+    usage: //drain
+  "/schem":
+    description: Vanilika World //schem
+    usage: //schem
+  "/jumpto":
+    description: Vanilika World //jumpto
+    usage: //jumpto
+  "/thru":
+    description: Vanilika World //thru
+    usage: //thru
+  "/up":
+    description: Vanilika World //up
+    usage: //up
+permissions:
+  vedit.*:
+    description: Все команды редактора
+    default: op
+    children:
+      vedit.wand: true
+      vedit.pos1: true
+      vedit.pos2: true
+      vedit.sel: true
+      vedit.size: true
+      vedit.expand: true
+      vedit.contract: true
+      vedit.shift: true
+      vedit.set: true
+      vedit.replace: true
+      vedit.walls: true
+      vedit.faces: true
+      vedit.sphere: true
+      vedit.hsphere: true
+      vedit.cyl: true
+      vedit.hcyl: true
+      vedit.stack: true
+      vedit.move: true
+      vedit.copy: true
+      vedit.cut: true
+      vedit.paste: true
+      vedit.rotate: true
+      vedit.flip: true
+      vedit.undo: true
+      vedit.redo: true
+      vedit.clearclipboard: true
+      vedit.count: true
+      vedit.drain: true
+      vedit.schem: true
+      vedit.jumpto: true
+      vedit.thru: true
+      vedit.up: true
+      vedit.limit.bypass: true
+  vedit.wand:
+    description: Команда //wand
+    default: op
+  vedit.pos1:
+    description: Команда //pos1
+    default: op
+  vedit.pos2:
+    description: Команда //pos2
+    default: op
+  vedit.sel:
+    description: Команда //sel
+    default: op
+  vedit.size:
+    description: Команда //size
+    default: op
+  vedit.expand:
+    description: Команда //expand
+    default: op
+  vedit.contract:
+    description: Команда //contract
+    default: op
+  vedit.shift:
+    description: Команда //shift
+    default: op
+  vedit.set:
+    description: Команда //set
+    default: op
+  vedit.replace:
+    description: Команда //replace
+    default: op
+  vedit.walls:
+    description: Команда //walls
+    default: op
+  vedit.faces:
+    description: Команда //faces
+    default: op
+  vedit.sphere:
+    description: Команда //sphere
+    default: op
+  vedit.hsphere:
+    description: Команда //hsphere
+    default: op
+  vedit.cyl:
+    description: Команда //cyl
+    default: op
+  vedit.hcyl:
+    description: Команда //hcyl
+    default: op
+  vedit.stack:
+    description: Команда //stack
+    default: op
+  vedit.move:
+    description: Команда //move
+    default: op
+  vedit.copy:
+    description: Команда //copy
+    default: op
+  vedit.cut:
+    description: Команда //cut
+    default: op
+  vedit.paste:
+    description: Команда //paste
+    default: op
+  vedit.rotate:
+    description: Команда //rotate
+    default: op
+  vedit.flip:
+    description: Команда //flip
+    default: op
+  vedit.undo:
+    description: Команда //undo
+    default: op
+  vedit.redo:
+    description: Команда //redo
+    default: op
+  vedit.clearclipboard:
+    description: Команда //clearclipboard
+    default: op
+  vedit.count:
+    description: Команда //count
+    default: op
+  vedit.drain:
+    description: Команда //drain
+    default: op
+  vedit.schem:
+    description: Команда //schem
+    default: op
+  vedit.jumpto:
+    description: Команда //jumpto
+    default: op
+  vedit.thru:
+    description: Команда //thru
+    default: op
+  vedit.up:
+    description: Команда //up
+    default: op
+  vedit.limit.bypass:
+    description: Без лимита блоков в одной операции
+    default: op
+  vguard.*:
+    description: Все права регионов
+    default: op
+    children:
+      vguard.define: true
+      vguard.redefine: true
+      vguard.claim: true
+      vguard.remove: true
+      vguard.list: true
+      vguard.info: true
+      vguard.flags: true
+      vguard.flag: true
+      vguard.addowner: true
+      vguard.addmember: true
+      vguard.removeowner: true
+      vguard.removemember: true
+      vguard.priority: true
+      vguard.teleport: true
+      vguard.select: true
+      vguard.reload: true
+      vguard.bypass: true
+      vguard.own: true
+  vguard.define:
+    description: Команда /rg define
+    default: op
+  vguard.redefine:
+    description: Команда /rg redefine
+    default: op
+  vguard.claim:
+    description: Команда /rg claim
+    default: op
+  vguard.remove:
+    description: Команда /rg remove
+    default: op
+  vguard.list:
+    description: Команда /rg list
+    default: op
+  vguard.info:
+    description: Команда /rg info
+    default: true
+  vguard.flags:
+    description: Команда /rg flags
+    default: true
+  vguard.flag:
+    description: Команда /rg flag
+    default: op
+  vguard.addowner:
+    description: Команда /rg addowner
+    default: op
+  vguard.addmember:
+    description: Команда /rg addmember
+    default: op
+  vguard.removeowner:
+    description: Команда /rg removeowner
+    default: op
+  vguard.removemember:
+    description: Команда /rg removemember
+    default: op
+  vguard.priority:
+    description: Команда /rg priority
+    default: op
+  vguard.teleport:
+    description: Команда /rg teleport
+    default: op
+  vguard.select:
+    description: Команда /rg select
+    default: op
+  vguard.reload:
+    description: Команда /rg reload
+    default: op
+  vguard.bypass:
+    description: Обход защиты всех регионов
+    default: op
+  vguard.own:
+    description: Управлять своими регионами (участники, флаги, удаление)
+    default: true
+  vguard.newbie.bypass:
+    description: Обход защиты новичков на спавне
+    default: op
+  vguard.spawn.bypass:
+    description: Строить в зоне спавна
+    default: op
